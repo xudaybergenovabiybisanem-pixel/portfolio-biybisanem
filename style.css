@@ -1,0 +1,256 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica,  sans-serif;
+    color: black;
+    background: white;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.header {
+    background: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.logo {
+    font-weight: 900;
+    font-size: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.nav {
+    display: flex;
+    gap: 25px;
+}
+
+.nav a {
+    color: white;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: opacity 0.3s ease;
+}
+
+.nav a:hover {
+    opacity: 0.7;
+}
+
+.hero {
+    padding: 60px 20px;
+    border-bottom: 3px solid black;
+}
+
+.hero-photo {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 30px;
+    filter: grayscale(100%);
+    object-fit: cover;
+}
+
+.hero-content {
+    display: contents;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.name {
+    color: inherit;
+}
+
+.subtitle {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.bio {
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: black;
+    color: white;
+    padding: 15px 40px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: white;
+    color:black;
+    outline: 3px solid black;
+}
+
+.skills {
+    padding: 60px 20px;
+    border-bottom: 3px solid black;
+}
+
+.skills h2 {
+    font-size: 24px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  max-width: 1200px;
+}
+
+.skill-card {
+   background:white;
+   border: 3px solid black;
+   padding: 25px;
+   transition: all 0.3s ease;
+}
+
+.skill-card:hover {
+    background: black;
+    color: white;
+}
+
+.skill-card:hover .skill-icon {
+    transform: rotate(360deg);
+}
+
+.skill-icon {
+    font-size: 30px;
+    display: inline-block;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease;
+}
+.skill-card h3 {
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-top: 10px;
+}
+
+.about {
+    padding: 60px 20px;
+    border-bottom: 3px solid black;
+}
+
+.about h2 {
+    font-size: 24px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+.about-content {
+    max-width: 600px;
+}
+
+.about-content p {
+    margin-bottom: 15px;
+}
+
+.contact {
+    padding: 60px 20px;
+    border-bottom: 3px solid black;
+}
+
+.contact h2 {
+    font-size: 24px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+}
+
+.contact-item {
+    border: 3px solid black;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+.contact-item:hover {
+    background-color: black;
+    color: white;
+}
+
+.contact-item:hover .contact-icon {
+ animation: shake 0.4s ease;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}
+
+.contact-icon {
+    font-size: 24px;
+    display:inline-block;
+    margin-bottom: 10px;
+}
+
+.contact-item p {
+    font-size: 14px;
+    margin: 0;
+    word-break: break-word;
+}
+
+.footer {
+    background: black;
+    color: white;
+    padding:20px;
+    text-align: center;
+}
+
+.footer p {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+@media (min-width: 768px) {
+    .skills-grid {
+        grid-template-columns: repeat(4,1fr);
+    }
+    .contact-grid {
+        grid-template-columns: repeat(4,1fr);
+    }
+    .hero-h1 {
+        font-size: 64px;
+    }
+}
